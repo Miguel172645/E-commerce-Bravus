@@ -1,0 +1,235 @@
+* {
+    margin: 0
+}
+
+#fundo {
+    background-color: #C0A564;
+    width: 100%;
+    height: 120vh;
+}
+
+.AtendimentoBravus {
+    color: black;
+    font-family: 'Inria Sans', sans-serif;
+    font-size: 300%;
+    margin-left: 4%;
+    padding-top: 7%;
+}
+
+.TxtContatos {
+    color: black;
+    font-family: 'Inria Sans', sans-serif;
+    font-size: 130%;
+    margin-left: 4%;
+    margin-top: 2%;
+}
+
+.LogoPagContatos {
+    position: relative;
+    width: 10%;
+    margin-left: 80%;
+    margin-top: -20%;
+}
+
+.DadosPessoais {
+    font-family: 'Inria Sans', sans-serif;
+    color: black;
+    display: flex;
+    flex-direction: column;
+    gap: 4em;
+    margin-top: 4%;
+    margin-left: 10%;
+}
+
+.Input {
+    background-color: black;
+    width: 40%;
+    margin-left: 0.3%;
+    color: white;
+    border: white;
+}
+
+button {
+    background-color: black;
+    color: white;
+    width: 13%;
+    height: 7%;
+    border: black;
+    margin-left: 76%;
+    margin-top: -10%;
+}
+
+button:hover {
+    transition: 0.3s;
+    background-color: #b07b15;
+    color: black;
+}
+
+#Logo {
+    width: 5%;
+    margin-left: 10%;
+    margin-top: -1.5%;
+}
+
+.cabeçalho {
+    background-color: black;
+    color: white;
+    height: 2.4%;
+    padding: 2.5% 0;
+    font-family: 'Inria Sans', sans-serif;
+    font-size: 77%;
+    display: flex;
+    gap: 8em;
+    justify-content: center;
+    align-items: center;
+}
+
+.user {
+    position: absolute;
+    width: 1.5%;
+    fill: white;
+    margin-left: 78%;
+    margin-top: -6%;
+}
+
+.carrinho {
+    position: absolute;
+    width: 1.5%;
+    fill: white;
+    margin-left: 90%;
+    margin-top: -1.8%;
+}
+
+#EntreCadastre-se {
+    color: white;
+    font-family: 'Inria Sans', sans-serif;
+    font-size: 100%;
+    margin-left: 81.1%;
+    margin-top: -6.3%;
+}
+
+.barradepesquisa {
+    position: absolute;
+    margin-left: 77%;
+    margin-top: -3%;
+    width: 14%;
+}
+
+#FinalDoSite {
+    background-color: black;
+    margin-top: 6%;
+    height: 40%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    gap: 0.5em;
+}
+
+
+.posicao5 {
+    margin-left: 28%;
+    margin-top: -19%;
+    font-family: 'Inria Sans', sans-serif;
+    font-size: 70%;
+    color: white;
+}
+
+.posicao8 {
+    margin-left: 28%;
+    margin-top: 1.2%;
+    font-family: 'Inria Sans', sans-serif;
+    font-size: 70%;
+    color: white;
+}
+
+.posicao9 {
+    margin-left: 47.8%;
+    margin-top: -13.6%;
+    font-family: 'Inria Sans', sans-serif;
+    font-size: 70%;
+    color: white;
+}
+
+.posicao10 {
+    margin-left: 47.8%;
+    margin-top: 1.2%;
+    font-family: 'Inria Sans', sans-serif;
+    font-size: 70%;
+    color: white;
+}
+
+.posicao11 {
+    margin-left: 65%;
+    margin-top: -8%;
+    font-family: 'Inria Sans', sans-serif;
+    font-size: 70%;
+    color: white;
+}
+
+.posicao12 {
+    margin-left: 65%;
+    margin-top: 1.2%;
+    font-family: 'Inria Sans', sans-serif;
+    font-size: 70%;
+    color: white;
+}
+
+.posicao13 {
+    margin-left: 89%;
+    margin-top: -6.2%;
+    font-family: 'Inria Sans', sans-serif;
+    font-size: 70%;
+    color: white;
+}
+
+.posicao14 {
+    margin-left: 89%;
+    margin-top: 1.2%;
+    font-family: 'Inria Sans', sans-serif;
+    font-size: 70%;
+    color: white;
+}
+
+.LogoDeBaixo {
+    width: 18%;
+    margin-top: -9%;
+    margin-left: 4.5%;
+}
+
+.Tiktok {
+    position: absolute;
+    width: 2%;
+    margin-left: 80%;
+    margin-top: -3%;
+}
+
+.instagram {
+    position: absolute;
+    width: 1.8%;
+    margin-left: 77%;
+    margin-top: -2.8%;
+}
+
+.facebook {
+    position: absolute;
+    width: 2.5%;
+    margin-left: 73.4%;
+    margin-top: -3%;
+}
+
+.SigaAMArca {
+    color: white;
+    margin-left: 71.2%;
+    margin-top: -5%;
+    font-size: 100%;
+    font-family: 'Inria Sans', sans-serif;
+}
+
+.Contato {
+    color: white;
+    font-family: 'Inria Sans', sans-serif;
+    font-size: 150%;
+    font-weight: 600;
+    text-decoration: none;
+}
